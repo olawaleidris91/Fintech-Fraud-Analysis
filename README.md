@@ -31,11 +31,11 @@ The analysis focuses on three main questions:
 
 Based on the findings, the following actions are recommended:
 
-- Prioritise high-risk categories: Apply closer monitoring to categories with unusually high fraud rates, while considering their transaction volumes.
-- Strengthen merchant monitoring: Investigate merchants with consistently high fraud rates and large numbers or values of fraudulent transactions.
-- Review high-value transactions: Consider additional verification for unusually large transactions, as fraudulent transactions had considerably higher average amounts.
-- Improve transaction monitoring: Use transaction patterns and historical fraud indicators to support early identification of suspicious activity.
-- Monitor customer segments: Continue reviewing fraud activity across age groups and gender categories without treating transaction counts alone as evidence of higher individual risk.
+- **Prioritise high-risk categories:** Apply closer monitoring to categories with unusually high fraud rates, while considering their transaction volumes.
+- **Strengthen merchant monitoring:** Investigate merchants with consistently high fraud rates and large numbers or values of fraudulent transactions.
+- **Review high-value transactions:** Consider additional verification for unusually large transactions, as fraudulent transactions had considerably higher average amounts.
+- **Improve transaction monitoring:** Use transaction patterns and historical fraud indicators to support early identification of suspicious activity.
+- **Monitor customer segments:** Continue reviewing fraud activity across age groups and gender categories without treating transaction counts alone as evidence of higher individual risk.
 
 
 ## Dashboard
